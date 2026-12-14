@@ -1,13 +1,13 @@
-=====================================================
- ORACLE DATA MASTER TOOLS KIT (DMOTK) - DEMO 1
- ====================================================
+ORACLE DATA MASTER TOOLS KIT (DMOTK) - DEMO 1
 
+------------
 CONTENIDO
+------------
   1. Que hace la demo
  
-=====================================================
+-------------
  1. QUE HACE LA DEMO
-=====================================================
+-------------
 Plataforma web para administrar datos maestros que luego se cargan en Oracle
 Fusion Cloud (Articulos, Clientes, Precios y Descuentos).
 
