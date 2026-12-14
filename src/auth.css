@@ -1,0 +1,3 @@
+.login-message--error { color: #b42318; }
+.login-message--ok { color: #176b3a; }
+.login-button:disabled { opacity: 0.6; cursor: wait; }
